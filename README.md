@@ -27,3 +27,12 @@ Aplicación para compartir la lista de la compra, repartir tareas domésticas y 
 **Python · Flask · SQLite**
 
 [Repositorio](https://github.com/FarraPalma/web-familiar) · [Guía de instalación](https://github.com/FarraPalma/web-familiar#ejecutar-en-local) · [Historial](https://github.com/FarraPalma/web-familiar/commits)
+
+
+### Doñana Bar · Repositorio privado
+
+Web de Cafetería Doñana con información del local y una demo estática para presentar el diseño.
+
+**Python · Flask · SQLite · JavaScript**
+
+[Repositorio y documentación · requiere acceso](https://github.com/FarraPalma/donana-bar) · [Historial](https://github.com/FarraPalma/donana-bar/commits)
