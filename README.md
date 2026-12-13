@@ -1,11 +1,29 @@
-![Rafa Palma · Desarrollo web y automatización al atardecer en el Guadalquivir](./guadalquivir.svg)
+![Rafa Palma · Desarrollo web y automatización](./guadalquivir.svg)
 
-Me gusta convertir el «esto hay que hacerlo todos los días» en un botón.
+En **Soluciones TIC** desarrollo aplicaciones web y automatizo tareas para pequeñas empresas. Trabajo en herramientas que ayudan a coordinar equipos, organizar avisos y reducir el trabajo manual.
 
-### ¿Qué vienes a buscar?
+## Proyectos
 
-| Proyecto | Tecnología | Accesos |
-| :--- | :--- | :--- |
-| **DASEF** · Demo de oficina y técnicos | 🟦 TypeScript | [Código](https://github.com/FarraPalma/stic-dasef-experience) · [Cambios](https://github.com/FarraPalma/stic-dasef-experience/commits) |
-| **Web familiar** · Organización del hogar | 🟨 Python | [Código](https://github.com/FarraPalma/web-familiar) · [Cambios](https://github.com/FarraPalma/web-familiar/commits) |
-| **OffiHome** · Organización del hogar 🔒 Privado | React · TypeScript · Django | [Código (requiere acceso)](https://github.com/FarraPalma/OffiHome) · [Cambios](https://github.com/FarraPalma/OffiHome/commits) |
+### DASEF Experience
+
+Demo de coordinación entre oficina y técnicos. Un aviso recorre la agenda, la asignación al técnico y el cierre del parte. Incluye conversaciones simuladas de WhatsApp y gestión de flota.
+
+**React · TypeScript · Vite**
+
+[Repositorio](https://github.com/FarraPalma/stic-dasef-experience) · [Guía para ejecutar la demo](https://github.com/FarraPalma/stic-dasef-experience#ejecutar-en-local) · [Historial](https://github.com/FarraPalma/stic-dasef-experience/commits)
+
+### OffiHome · Repositorio privado
+
+Aplicación para organizar compras, inventario, calendario y documentos del hogar. Incluye un espacio 3D para navegar entre módulos.
+
+**React · TypeScript · Three.js · Django**
+
+[Repositorio y documentación · requiere acceso](https://github.com/FarraPalma/OffiHome) · [Historial](https://github.com/FarraPalma/OffiHome/commits)
+
+### Web familiar
+
+Aplicación para compartir la lista de la compra, repartir tareas domésticas y llevar un registro de puntos y recompensas.
+
+**Python · Flask · SQLite**
+
+[Repositorio](https://github.com/FarraPalma/web-familiar) · [Guía de instalación](https://github.com/FarraPalma/web-familiar#ejecutar-en-local) · [Historial](https://github.com/FarraPalma/web-familiar/commits)
