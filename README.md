@@ -36,3 +36,11 @@ Web de Cafetería Doñana con información del local y una demo estática para p
 **Python · Flask · SQLite · JavaScript**
 
 [Repositorio y documentación · requiere acceso](https://github.com/FarraPalma/donana-bar) · [Historial](https://github.com/FarraPalma/donana-bar/commits)
+
+### Salón Diamond · Repositorio privado
+
+Demo de reservas para Salón Diamond e Iván Barber. Reúne siete propuestas para explorar los servicios de barbería, peluquería y estética y probar el flujo de reserva.
+
+**HTML · CSS · JavaScript**
+
+[Repositorio y documentación · requiere acceso](https://github.com/FarraPalma/salon-diamonds-demo) · [Historial](https://github.com/FarraPalma/salon-diamonds-demo/commits)
